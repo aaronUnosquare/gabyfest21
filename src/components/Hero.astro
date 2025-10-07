@@ -1,0 +1,40 @@
+---
+import collage from "../assets/images/bg_collage2x.webp";
+---
+
+<section
+  class="min-h-screen relative flex items-center justify-center px-4 py-8"
+>
+  <div
+    class="absolute inset-0 bg-[url('/src/assets/images/bg_page.webp')] bg-cover bg-center"
+  >
+  </div>
+
+  <div
+    class="relative z-10 text-center"
+    data-aos="fade-up"
+    data-aos-delay="50"
+    data-aos-duration="2000"
+    data-aos-mirror="true"
+  >
+    <img
+      src={collage.src}
+      alt="Gaby fest collage"
+      class="w-[80%] m-auto h-full object-cover mt-[-15%] lg:w-[60%] lg:mt-[-5%]"
+    />
+    <h1
+      class="font-dancing text-4xl text-stone-950 lg:text-7xl font-extrabold text-gradient mb-12 w-[90%] m-auto"
+    >
+      Te invito a celebrar mis
+      <span class="block text-5xl font-extrabold mt-1 lg:text-7xl">21</span>
+    </h1>
+  </div>
+</section>
+
+<style>
+  @reference "tailwindcss";
+
+  /* h1 {
+    @apply text-4xl font-bold text-center;
+  } */
+</style>

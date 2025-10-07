@@ -1,11 +1,39 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import Layout from "../layouts/Layout.astro";
+import Hero from "../components/Hero.astro";
+import EventDetails from "../components/EventDetails.astro";
+import Confirmation from "../components/Confirmation.astro";
+import Footer from "../components/Footer.astro";
+import PlayIcon from "../assets/images/play-icon.svg";
+import StopIcon from "../assets/images/stop-icon.svg";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
 <Layout>
-	<Welcome />
+  <Hero />
+  <EventDetails />
+  <Confirmation />
+  <Footer />
+
+  <div class="fixed bottom-3 right-3">
+    <button
+      id="player-button"
+      class="bg-pink-custom-600 hover:bg-pink-custom-700 p-4 rounded-full"
+    >
+      <PlayIcon
+        id="play-icon"
+        class="w-6 h-6 fill-white text-white !stroke-white"
+      />
+      <StopIcon
+        id="stop-icon"
+        class="w-6 h-6 fill-white text-white !stroke-white hidden"
+      />
+    </button>
+    <audio id="player" src="/audio/tini.mp3" loop></audio>
+  </div>
 </Layout>
+
+<script is:inline src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="../assets/scripts/main.js"></script>

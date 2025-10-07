@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #d4af37;
+  --color-primary-50: #fefbf0; /* gold-50 */
+  --color-primary-100: #fdf6d8; /* gold-100 */
+  --color-primary-200: #fbedb1; /* gold-200 */
+  --color-primary-300: #f8e08a; /* gold-300 */
+  --color-primary-400: #f5d463; /* gold-400 */
+  --color-primary-500: #d4af37; /* gold-500 */
+  --color-primary-600: #b8962f; /* gold-600 */
+  --color-primary-700: #9c7d27; /* gold-700 */
+  --color-primary-800: #80641f; /* gold-800 */
+  --color-primary-900: #644b17; /* gold-900 */
+
+  --color-main-bg: #e8e8e8;
+
+  /* Secondary Colors */
+  --color-secondary: #f7e7ce; /* champagne-500 */
+  --color-secondary-50: #fefcf8; /* champagne-50 */
+  --color-secondary-100: #fdf9f1; /* champagne-100 */
+  --color-secondary-200: #fbf3e3; /* champagne-200 */
+  --color-secondary-300: #f9edd5; /* champagne-300 */
+  --color-secondary-400: #f8ead1; /* champagne-400 */
+  --color-secondary-500: #f7e7ce; /* champagne-500 */
+  --color-secondary-600: #e6d4b8; /* champagne-600 */
+  --color-secondary-700: #d5c1a2; /* champagne-700 */
+  --color-secondary-800: #c4ae8c; /* champagne-800 */
+  --color-secondary-900: #b39b76; /* champagne-900 */
+
+  /* Accent Colors */
+  --color-accent: #e8b4b8; /* rose-gold-500 */
+  --color-accent-50: #fdf8f9; /* rose-gold-50 */
+  --color-accent-100: #fbf1f2; /* rose-gold-100 */
+  --color-accent-200: #f7e3e5; /* rose-gold-200 */
+  --color-accent-300: #f3d5d8; /* rose-gold-300 */
+  --color-accent-400: #efc4c8; /* rose-gold-400 */
+  --color-accent-500: #e8b4b8; /* rose-gold-500 */
+  --color-accent-600: #d19ea3; /* rose-gold-600 */
+  --color-accent-700: #ba888e; /* rose-gold-700 */
+  --color-accent-800: #a37279; /* rose-gold-800 */
+  --color-accent-900: #8c5c64; /* rose-gold-900 */
+
+  /* Status Colors */
+  --color-success: #8fbc8f; /* sage-green-500 */
+  --color-success-50: #f4f8f4; /* sage-green-50 */
+  --color-success-100: #e9f1e9; /* sage-green-100 */
+  --color-success-200: #d3e3d3; /* sage-green-200 */
+  --color-success-300: #bdd5bd; /* sage-green-300 */
+  --color-success-400: #a7c9a7; /* sage-green-400 */
+  --color-success-500: #8fbc8f; /* sage-green-500 */
+  --color-success-600: #7fa67f; /* sage-green-600 */
+  --color-success-700: #6f906f; /* sage-green-700 */
+  --color-success-800: #5f7a5f; /* sage-green-800 */
+  --color-success-900: #4f644f; /* sage-green-900 */
+
+  --color-warning: #deb887; /* burlywood-500 */
+  --color-warning-50: #fbf8f2; /* burlywood-50 */
+  --color-warning-100: #f7f1e5; /* burlywood-100 */
+  --color-warning-200: #efe3cb; /* burlywood-200 */
+  --color-warning-300: #e7d5b1; /* burlywood-300 */
+  --color-warning-400: #e2ce9c; /* burlywood-400 */
+  --color-warning-500: #deb887; /* burlywood-500 */
+  --color-warning-600: #c8a577; /* burlywood-600 */
+  --color-warning-700: #b29267; /* burlywood-700 */
+  --color-warning-800: #9c7f57; /* burlywood-800 */
+  --color-warning-900: #866c47; /* burlywood-900 */
+
+  --color-error: #cd919e; /* muted-rose-500 */
+  --color-error-50: #faf6f7; /* muted-rose-50 */
+  --color-error-100: #f5edef; /* muted-rose-100 */
+  --color-error-200: #ebdbdf; /* muted-rose-200 */
+  --color-error-300: #e1c9cf; /* muted-rose-300 */
+  --color-error-400: #d7adbf; /* muted-rose-400 */
+  --color-error-500: #cd919e; /* muted-rose-500 */
+  --color-error-600: #b8828e; /* muted-rose-600 */
+  --color-error-700: #a3737e; /* muted-rose-700 */
+  --color-error-800: #8e646e; /* muted-rose-800 */
+  --color-error-900: #79555e; /* muted-rose-900 */
+
+  --color-pink-custom: #f3218a;
+
+  --color-pink-custom-50: #f5eff2;
+  --color-pink-custom-100: #f7b4d6;
+  --color-pink-custom-200: #f181b9;
+  --color-pink-custom-300: #eb4d9c;
+  --color-pink-custom-400: #e61980;
+  --color-pink-custom-500: #b21463;
+  --color-pink-custom-600: #7e0e46;
+  --color-pink-custom-700: #4b0829;
+  --color-pink-custom-800: #17030d;
+}
+
+.font-playfair {
+  font-family: Playfair Display, serif;
+}
+
+.font-dancing {
+  font-family: Dancing Script, cursive;
+}
+
+/* .space-x-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-x-reverse: 0;
+  margin-right: calc(1rem * var(--tw-space-x-reverse));
+  margin-left: calc(1rem * calc(1 - var(--tw-space-x-reverse)));
+}
+
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+} */
